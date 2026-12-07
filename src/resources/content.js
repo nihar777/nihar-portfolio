@@ -4,8 +4,8 @@ const person = {
   get name() {
     return `${this.firstName} ${this.lastName}`;
   },
-  role: "React Native Developer",
-  avatar: "/images/avatar.jpg",
+  role: "React Native Platform & Infrastructure Engineer",
+  avatar: "/images/avatar.png",
   email: "nihardevmurari7@gmail.com",
   location: "Asia/Kolkata", // Expecting the IANA time zone identifier, e.g., 'Europe/Vienna'
   availability: "Open to US & UK shifts, flexible remote",
@@ -59,15 +59,14 @@ featured: {
   display: true,
   title: (
     <>
-      Recent projects: <strong className="ml-4">Emari Roast Cafe</strong> {" "} & {" "}
-      <strong>Referaly</strong>
+      Recent project: <strong className="ml-4">voy!</strong> — nightlife &amp; social networking
     </>
   ),
   href: "/work",
 },
 subline: (
   <>
-    I'm Nihar, a mobile app developer specializing in{" "}
+    I'm Nihar, a React Native platform and infrastructure engineer specializing in{" "}
     <strong>React Native</strong>, where I craft high-quality, cross-platform
     apps.<br />Beyond client work, I love building and experimenting with my
     own projects.
@@ -96,13 +95,15 @@ const about = {
     title: "Introduction",
     description: (
       <>
-        Nihar Devmurari is an Ahmedabad-based React Native mobile app developer
-        with 4.7 years of experience crafting high-performance, cross-platform
-        applications. Skilled in React Native, JavaScript, TypeScript, and
-        modern UI/UX practices, he is passionate about building seamless digital
-        experiences for Android and iOS. Open to remote opportunities worldwide,
-        he blends technical expertise with a focus on delivering user-centric
-        mobile solutions.
+        Nihar Devmurari is a React Native engineer with 6+ years of experience,
+        working on the layer beneath the app: build systems, native module
+        wiring, CLI tooling, caching and cross-platform correctness. Alongside
+        production mobile work, he contributes to the React Native ecosystem,
+        including Android build-system fixes in react-native-reanimated, config
+        loading in the React Native CLI, and platform and caching fixes in
+        Mattermost's React Native client. He also maintains Apollo Cache
+        Copilot, an open-source TypeScript developer tool for diagnosing Apollo
+        cache defects.
       </>
     ),
   },
@@ -111,8 +112,36 @@ const about = {
     title: "Work Experience",
     experiences: [
       {
+        company: "IndiaNIC Infotech Limited",
+        timeframe: "Dec 2025 - Present",
+        role: "Software Engineer",
+        achievements: [
+          <>
+            Experienced in developing and maintaining production React Native
+            applications.
+          </>,
+          <>
+            Works on API integrations, payment gateways, notifications, real-time
+            services and third-party SDK integrations.
+          </>,
+        ],
+        images: [],
+      },
+      {
+        company: "Independent",
+        timeframe: "Aug 2025 - Dec 2025",
+        role: "Freelance React Native Developer",
+        achievements: [
+          <>
+            Worked with international clients and teams across France, the UK
+            and the USA.
+          </>,
+        ],
+        images: [],
+      },
+      {
         company: "Ninjatech",
-        timeframe: "May 2024 - Present",
+        timeframe: "May 2024 - Aug 2025",
         role: "Senior Software Developer",
         achievements: [
           <>
@@ -147,7 +176,7 @@ const about = {
       {
         company: "Shine Infosoft",
         timeframe: "Mar 2023 - Aug 2023",
-        role: "Sr. Mobile App Developer",
+        role: "Senior Mobile App Developer",
         achievements: [
           <>
             Led development of Credit Mountain, a USA FinTech app, achieving 20%
@@ -163,7 +192,7 @@ const about = {
       {
         company: "Shine Infosoft",
         timeframe: "Jun 2021 - Mar 2023",
-        role: "Jr. React Native Developer",
+        role: "Junior React Native Developer",
         achievements: [
           <>
             Built apps like Skill India Digital and Whimstay, achieving 98%
@@ -177,7 +206,7 @@ const about = {
         images: [],
       },
       {
-        company: "Silicon Valley WebDev Services",
+        company: "Silicon Valley WebDev",
         timeframe: "Jan 2021 - Jun 2021",
         role: "React Native Developer",
         achievements: [
@@ -202,17 +231,15 @@ const about = {
         name: "Saurashtra University, Gujarat",
         description: (
           <>
-            Completed Bachelor's in Computer Applications with a focus on
-            computer science and software development.
+            Bachelor of Computer Engineering, 2023 – 2025.
           </>
         ),
       },
       {
-        name: "Sabarmati University, Gujarat",
+        name: "Sabarmati University (formerly Calorx Teachers' University), Gujarat",
         description: (
           <>
-            Currently pursuing a Master's degree in an external program,
-            specializing in computer science.
+            Master of Computer Applications (MCA), 2025 – Present.
           </>
         ),
       },
